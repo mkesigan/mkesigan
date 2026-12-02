@@ -1,140 +1,166 @@
-# Hi there, I'm Kesigan Mukuntharathan 👋
 
-### AI/ML Engineer Aspirant | Data Science Undergraduate | Generative AI & MLOps Enthusiast
+# Hi, I'm Kesigan Mukuntharathan 👋
 
-I'm a **BSc (Hons) Information Technology undergraduate specializing in Data Science** at the **Sri Lanka Institute of Information Technology (SLIIT)**, with a **CGPA of 3.61/4.00** and an expected graduation in **2027**.
+### Artificial Intelligence Engineer Intern at HABB Global | Data Science Undergraduate at SLIIT | Aspiring AI/ML Engineer
 
-I'm passionate about building intelligent, practical AI solutions, from training machine learning and deep learning models to developing **LLM-powered applications, Agentic AI systems, Retrieval-Augmented Generation (RAG) pipelines, and MLOps workflows**.
+I'm an Information Technology undergraduate specializing in **Data Science** at the **Sri Lanka Institute of Information Technology (SLIIT)**, with a current **CGPA of 3.51/4.00**.
 
-My goal is to become an **AI/ML Engineer**, focusing on scalable, reliable, and production-ready AI systems.
+Currently, I'm working as an **Artificial Intelligence Engineer Intern at HABB Global**, developing my experience in AI engineering and intelligent application development.
+
+I'm passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI**. My interests include building LLM-powered applications, Agentic AI systems, Retrieval-Augmented Generation (RAG) pipelines, and reliable ML workflows.
+
+My long-term goal is to become an **AI/ML Engineer**, building practical, scalable, and production-ready intelligent systems.
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 Current Focus
 
-- 🤖 Building intelligent AI agents and multi-agent workflows
-- 🧠 Developing LLM applications using RAG, LangGraph, and vector databases
-- 📊 Training, evaluating, and deploying machine learning models
-- ⚙️ Exploring MLOps, automated retraining, model evaluation, and deployment governance
-- 🔬 Researching confidence-based decision-making for autonomous ML systems
-- 🌱 Strengthening my foundations in Deep Learning, NLP, Generative AI, and Cloud technologies
+- 🤖 Exploring Agentic AI and multi-agent architectures
+- 🧠 Building LLM-powered applications and RAG pipelines
+- 📊 Developing and evaluating Machine Learning and Deep Learning models
+- 🔬 Working with NLP and transformer-based architectures
+- ⚙️ Exploring MLOps, model reliability, and deployment governance
+- ☁️ Learning cloud technologies and scalable AI application development
+
+---
 
 ## 🛠️ Technical Skills
 
 **Programming Languages**
 
-Python • SQL • R • Java • C++ • JavaScript
+Python · SQL · R · Java · C++
 
 **Machine Learning & Deep Learning**
 
-Scikit-learn • XGBoost • PyTorch • TensorFlow • Hugging Face Transformers • Pandas • NumPy
+Scikit-learn · XGBoost · PyTorch · TensorFlow · Hugging Face Transformers
 
-**Generative AI & Agentic Systems**
+**Generative AI & LLM Engineering**
 
-LLMs • LangChain • LangGraph • RAG • Agentic AI • Prompt Engineering • Vector Embeddings • Qdrant
+LLMs · LangGraph · RAG · Agentic AI · Prompt Engineering · Vector Embeddings · Qdrant
 
 **Backend & Application Development**
 
-FastAPI • REST APIs • React.js • Next.js • Node.js • Express.js • Streamlit
+FastAPI · REST APIs · React.js · Next.js · Streamlit
+
+**Data Science & Analytics**
+
+Pandas · NumPy · Matplotlib · Seaborn · Power BI · Excel · Statistical Analysis · Feature Engineering
 
 **Databases & Data Engineering**
 
-PostgreSQL • MongoDB • MySQL • Qdrant • PySpark • Web Scraping • ETL Fundamentals
+PostgreSQL · MongoDB · MySQL · Qdrant · PySpark · BeautifulSoup
 
-**Data Analytics & Visualization**
+**Tools & Platforms**
 
-Power BI • Excel • Matplotlib • Seaborn • Data Preprocessing • Feature Engineering • Statistical Analysis
+Git · GitHub · Docker · Linux · Jupyter Notebook · Google Colab
 
-**Development & MLOps Tools**
+**Cloud Fundamentals**
 
-Git • GitHub • Docker • Linux • VS Code • Jupyter Notebook • Google Colab
-
-**Cloud Exposure**
-
-AWS Fundamentals • Google Cloud Fundamentals • Microsoft Azure Fundamentals
+AWS · Google Cloud Platform (GCP) · Microsoft Azure
 
 ---
 
 ## 💻 Featured Projects
 
-### 🤖 PulseAI — Autonomous Market Intelligence Platform
+### 🤖 [PulseAI – Autonomous Market Intelligence Platform](https://github.com/mkesigan)
 
 **Tech Stack:** Python, FastAPI, LangGraph, Qdrant, Llama 3, Next.js, Docker
 
-An AI-powered market intelligence platform that uses multi-agent workflows and Agentic RAG to analyze financial news and generate contextual insights.
+An autonomous market intelligence platform designed to monitor financial news, analyze sentiment, and generate contextual insights.
 
-- Developed autonomous workflows for news monitoring and sentiment analysis
-- Implemented vector-based retrieval using Qdrant
-- Integrated LLM inference through Groq and Llama 3
-- Built a FastAPI backend and Next.js dashboard
-- Containerized application services using Docker Compose
+- Developed multi-agent workflows using LangGraph.
+- Implemented Agentic RAG with Qdrant vector retrieval.
+- Integrated Groq and Llama 3 for LLM inference.
+- Built a FastAPI backend and Next.js dashboard.
+- Containerized the application using Docker Compose.
 
-### 🧠 Sentiment Analysis Using DistilBERT
+### 🧠 [Sentiment Analysis System – DistilBERT](https://github.com/mkesigan)
 
 **Tech Stack:** Python, PyTorch, Hugging Face Transformers, FastAPI, React
 
-An NLP application for classifying text sentiment using a fine-tuned DistilBERT model.
+An NLP application for sentiment classification using a fine-tuned DistilBERT transformer model.
 
-- Fine-tuned DistilBERT using the Sentiment140 dataset
-- Implemented text preprocessing and tokenization
-- Evaluated classification performance
-- Built a REST API for model inference
-- Integrated a React frontend for predictions
+- Fine-tuned DistilBERT on the 1.6-million-tweet Sentiment140 dataset.
+- Developed text preprocessing and tokenization pipelines.
+- Built a FastAPI REST API for model inference.
+- Integrated a React frontend for sentiment predictions.
 
-### 📊 Air Quality Index (AQI) Prediction System
+### 📊 [Air Quality Index (AQI) Prediction](https://github.com/mkesigan)
 
 **Tech Stack:** Python, Scikit-learn, Logistic Regression, Streamlit
 
-A machine learning application for predicting air quality categories using environmental and geospatial data.
+A machine learning application for predicting air quality categories using pollutant and geospatial data.
 
-- Performed data cleaning and feature engineering
-- Compared Logistic Regression, Random Forest, and Gradient Boosting
-- Achieved approximately **94% classification accuracy**
-- Developed an interactive Streamlit application
-- Implemented geolocation visualization and PDF reporting
+- Achieved approximately **94% classification accuracy**.
+- Compared Logistic Regression, Random Forest, and Gradient Boosting.
+- Evaluated models using F1-score and confusion matrices.
+- Developed an interactive Streamlit dashboard with geolocation mapping and PDF reporting.
 
-### 🔐 Password Safety AI — Multi-Agent Security System
+### 🔐 [Password Safety AI – Multi-Agent Security System](https://github.com/mkesigan)
 
 **Tech Stack:** Python, FastAPI, Next.js, MongoDB, AI Agents
 
-A collaborative AI-powered security application designed to improve password generation and safety.
+An AI-powered password security application using specialized agents for password generation and safety management.
 
-- Designed Generator, Watchdog, and Vault agent workflows
-- Developed multilingual password and passphrase generation
-- Integrated Have I Been Pwned for breach detection
-- Built backend APIs and an interactive web interface
+- Designed Generator, Watchdog, and Vault agent workflows.
+- Developed multilingual passphrase generation.
+- Integrated the Have I Been Pwned API for breach detection.
+- Achieved approximately **78% strong-password adoption among test users**.
 
+---
+
+## 🔬 Research & Academic Work
+
+### Intelligent MLOps Platform for Autonomous Data Drift Detection, Diagnosis and Repair
+
+**Research Focus:** Intelligent MLOps · Model Governance · Conformal Prediction · Risk-Controlled Model Release
+
+An ongoing research project exploring intelligent governance of machine learning models after data drift detection and model repair.
+
+My research contribution focuses on a **Conformal Risk-Controlled Model Release Controller**, investigating how evidence strength, future-safety forecasting, and population-aware risk assessment can support model release decisions.
+
+Key research interests:
+
+- Multi-source future-safety forecasting
+- Joint conformal release-safety calibration
+- Population-aware safety assessment
+- Evidence-adaptive model release decisions
+
+---
 
 ## 🎓 Education
 
 **Sri Lanka Institute of Information Technology (SLIIT)**
 
-BSc (Hons) in Information Technology — Data Science Specialization
+BSc (Hons) in Information Technology  
+Specialization: Data Science
 
-- CGPA: **3.61 / 4.00**
-- Expected Graduation: **2027**
+- Current CGPA: **3.51 / 4.00**
+- Expected Graduation: June 2027
 
-## 📜 Certifications & Learning
+---
 
-- IBM Machine Learning with Python — Coursera
-- IBM Python Project for Data Science — Coursera
-- IBM Data Visualization with Excel and Cognos — Coursera
-- IBM AI Engineering Professional Certificate — In Progress
+## 📜 Certifications & Continuous Learning
+
+- IBM AI Engineering Professional Certificate – In Progress
+- Machine Learning with Python – IBM
+- Python Project for Data Science – IBM
+- Data Visualization with Excel and Cognos – IBM
 
 ---
 
 ## 🎯 Career Interests
 
-AI Engineering • Machine Learning Engineering • Generative AI • LLM Applications • Agentic AI • NLP • MLOps • Data Science
+Artificial Intelligence Engineering · Machine Learning Engineering · Deep Learning · Generative AI · LLM Applications · Agentic AI · Natural Language Processing · MLOps · Data Science
 
-I'm interested in opportunities where I can contribute to real-world AI/ML development, collaborate with experienced engineers, and continuously improve my technical expertise.
-
-## 🤝 Connect With Me
-
-- 📧 **Email:** [Kesigan2308@gmail.com](mailto:Kesigan2308@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/kesigan-mukuntharathan](https://www.linkedin.com/in/kesigan-mukuntharathan)
-- 💻 **GitHub:** [github.com/mkesigan](https://github.com/mkesigan)
+I'm interested in building intelligent systems, solving real-world problems through AI, and continuously developing my engineering and research capabilities.
 
 ---
 
-*Building intelligent systems, learning continuously, and turning ideas into practical AI solutions.* 🚀
+## 🤝 Let's Connect
+
+- 📧 **Email:** [kesigan2308@gmail.com](mailto:kesigan2308@gmail.com)
+- 💼 **LinkedIn:** [Kesigan Mukuntharathan](https://www.linkedin.com/in/kesigan-mukuntharathan/)
+- 💻 **GitHub:** [github.com/mkesigan](https://github.com/mkesigan)
+
+---
